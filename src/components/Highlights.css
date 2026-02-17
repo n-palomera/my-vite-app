@@ -1,0 +1,57 @@
+.highlights-section {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.highlights-section h2 {
+  color: #003a70;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.values-heading {
+  color: #ff6600;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.values-list {
+  list-style-position: inside;
+  margin-bottom: 30px;
+  padding-left: 20px;
+}
+
+.values-list li {
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 1.05rem;
+}
+
+.events-heading {
+  color: #ff6600;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  margin-top: 25px;
+  font-weight: 600;
+}
+
+.events-list {
+  list-style-type: disc;
+  list-style-position: inside;
+  padding-left: 20px;
+}
+
+.events-list li {
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 1.05rem;
+}
+
+.events-list strong {
+  font-weight: 700;
+}
